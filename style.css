@@ -1,0 +1,31 @@
+body {
+    font-family: Arial, sans-serif;
+    text-align: center;
+    margin: 20px;
+}
+
+#memeContainer {
+    position: relative;
+    display: inline-block;
+    margin-top: 20px;
+    border: 2px solid #ffffff;
+    max-width: 500px;
+}
+
+#memeImage {
+    width: 100%;
+    height: auto;
+}
+
+#memeTextOverlay {
+    position: absolute;
+    top: 10px;
+    left: 50%;
+    transform: translateX(-50%);
+    color: rgb(255, 255, 255);
+    font-size: 30px;
+    font-weight: bold;
+    text-shadow: 4px 4px 4px rgba(0, 0, 0, 0.8);
+    text-align: center;
+    width: 90%;
+}
